@@ -1,0 +1,7 @@
+[plugin]
+name = "ad_creative_copygen"
+version = "0.7.0"
+api_version = "0.7"
+description = "Deterministic local copy providers; never invents prices, discounts, or claims"
+capabilities = []
+hooks = ["copy:default", "copy:passthrough", "copy:offer_first"]

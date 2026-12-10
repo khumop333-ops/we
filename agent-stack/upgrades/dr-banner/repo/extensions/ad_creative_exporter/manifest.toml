@@ -1,0 +1,7 @@
+[plugin]
+name = "ad_creative_exporter"
+version = "0.7.0"
+api_version = "0.7"
+description = "Deterministic PNG/JPEG/WebP byte encoders; host owns file writes"
+capabilities = []
+hooks = ["export:png", "export:jpeg", "export:webp"]

@@ -1,0 +1,7 @@
+[plugin]
+name = "ad_creative_brandkit"
+version = "0.7.0"
+api_version = "0.7"
+description = "Loads built-in demo brand kits and sandboxed assets/brand_kits/<id>.toml kits"
+capabilities = ["fs:read"]
+hooks = ["brandkit:default"]

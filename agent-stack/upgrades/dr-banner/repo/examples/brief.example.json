@@ -1,0 +1,18 @@
+{
+  "brand_kit": "example-client",
+  "preset": "flat_minimal",
+  "bundle": "quick",
+  "ab_test": true,
+  "offers": [
+    {
+      "offer_id": "acme-tuneup-json",
+      "headline": "Ready for the morning commute?",
+      "subhead": "Book a commuter bike check at our Hatfield workshop.",
+      "offer": "Free brake check with any full service in June.",
+      "cta": "Book a check",
+      "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+      "alt_headline": "Free brake check with your full service",
+      "alt_cta": "Check availability"
+    }
+  ]
+}

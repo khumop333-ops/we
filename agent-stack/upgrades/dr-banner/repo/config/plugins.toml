@@ -1,0 +1,32 @@
+# Plugin host configuration for ai-ad-banner-creative-generator (v0.7.0)
+# Paths are relative to the workspace root.
+
+[host]
+assets_root = "assets"
+render_root = "renders"
+export_root = "exports"
+presets_path = "config/presets.toml"
+max_workers = 4
+deterministic_default_seed = 6767
+strict_plugins = true
+
+[enabled]
+# Host loads config/presets.toml first; extensions then add copy, extra presets,
+# brand kits, and exporters. First registration wins (no silent overrides).
+plugins = [
+    "ad_creative_copygen",
+    "ad_creative_styler",
+    "ad_creative_brandkit",
+    "ad_creative_exporter",
+]
+
+[disabled]
+plugins = []
+
+[capabilities]
+# Effective plugin caps = manifest.capabilities INTERSECT this table (default deny).
+# All built-in copy/style/export work is local; brandkit only reads assets/.
+"ad_creative_copygen" = []
+"ad_creative_styler" = []
+"ad_creative_brandkit" = ["fs:read"]
+"ad_creative_exporter" = []

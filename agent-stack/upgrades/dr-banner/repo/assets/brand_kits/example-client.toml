@@ -1,0 +1,11 @@
+# Example client brand kit (fictional). Copy per client and lock approved values.
+[brand]
+id = "example-client"
+label = "Acme Cycles (Demo)"
+# Order: primary, surface, accent, ink
+palette = ["#1F3A2E", "#FAF9F5", "#B45309", "#1A2421"]
+headline_font = "Sans-Bold"
+body_font = "Sans-Regular"
+# logo_asset = "logos/acme-cycles.png"   # optional; path stays inside assets/
+safe_area_ratio = 0.06
+min_contrast = 4.5

@@ -1,0 +1,75 @@
+{
+  "checked_at": "2026-12-10T09:53:34+00:00",
+  "user_decisions": {
+    "ff_sync": "apply-both (marketingskills, starnet)",
+    "dr_banner": "fork-update (khumop333-ops/Dr.-Banner)"
+  },
+  "applied_remotely": false,
+  "blocker": "Arena GitHub App token: POST /git/refs -> 403 Resource not accessible by integration (needs Contents: Read & write on target repos)",
+  "safety": "Backup ref creation runs before any branch PATCH; both sync attempts stopped at backup creation; live SHAs re-verified unchanged.",
+  "live": {
+    "khumop333-ops/marketingskills": {
+      "branch": "main",
+      "head": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "backup_refs": 0
+    },
+    "khumop333-ops/starnet": {
+      "branch": "feat/harness-backend",
+      "head": "7ee93ceac14c6bcb500ab263e92186e3a2d8b5d7",
+      "backup_refs": 0
+    },
+    "khumop333-ops/Dr.-Banner": {
+      "branch": "main",
+      "head": "7671e41da4f6b5d9ec26ecdbb30295f6250ac142",
+      "backup_refs": 0,
+      "pages_site": false
+    }
+  },
+  "dr_banner_dry_run": {
+    "ok": true,
+    "changed": false,
+    "dry_run": true,
+    "repo": "khumop333-ops/Dr.-Banner",
+    "branch": "main",
+    "from": "7671e41da4f6b5d9ec26ecdbb30295f6250ac142",
+    "backup_ref": "refs/heads/backup/pre-v0.7.0-20261210-7671e41d",
+    "upsert_count": 57,
+    "delete_count": 0,
+    "deletes": [],
+    "unchanged": 3,
+    "total_source_files": 60,
+    "upload_bytes": 187282,
+    "reason": "would create refs/heads/backup/pre-v0.7.0-20261210-7671e41d then commit 57 upsert(s) + 0 delete(s) to main (force=false)"
+  },
+  "eligible_fast_forwards": [
+    {
+      "fork": "khumop333-ops/context7",
+      "branch": "master",
+      "behind_by": 1,
+      "from": "1d1ee6edbfc4654057a3dfee0bcf35d07d0c45ee",
+      "to": "d1a0328425e72cec152a53a5d97692b061358892"
+    },
+    {
+      "fork": "khumop333-ops/marketingskills",
+      "branch": "main",
+      "behind_by": 17,
+      "from": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "to": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3"
+    },
+    {
+      "fork": "khumop333-ops/OpenHands",
+      "branch": "main",
+      "behind_by": 3,
+      "from": "e4fa18414cf494c5660c412dfd3aa8f76d80ab11",
+      "to": "90289982aff9a1596fcb9939883765af1a1a95e0"
+    },
+    {
+      "fork": "khumop333-ops/starnet",
+      "branch": "feat/harness-backend",
+      "behind_by": 8730,
+      "from": "7ee93ceac14c6bcb500ab263e92186e3a2d8b5d7",
+      "to": "9e6b45c9d78dc24815656131853732ffc798b7ee"
+    }
+  ],
+  "policy_note": "OmniRoute release/v3.8.56 is +0/-10 behind but excluded from auto-FF by pin-release policy (deploy v3.8.55). context7 (+1) & OpenHands (+3) moved after the first audit and were not part of apply-both."
+}

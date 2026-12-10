@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "audited_at": "2026-12-10",
+  "rules": {
+    "OmniRoute": {
+      "layer": "inference-gateway",
+      "action": "pin-release",
+      "arena_fit": "configure-build-deploy",
+      "replacement": null,
+      "note": "Default branch release/v3.8.56 is ahead of latest published release v3.8.55; pin server deploys to a release tag. Embeds Caveman/RTK/LLMLingua-2 compression — pick one compression layer instead of stacking proxies. Stateful SQLite/SSE gateway: host on Docker/Fly.io/VPS/K8s, not ephemeral serverless."
+    },
+    "caveman": {
+      "layer": "token-efficiency",
+      "action": "keep-synced",
+      "arena_fit": "apply-rules-and-cli",
+      "replacement": null,
+      "note": "v5.1.0: Say less + Read less (Go proxy) + Auto + Blocks + waste fixes + compressed Browse. Apache-2.0 since 3.0.0; Caveman Cloud is separate commercial software and 'Caveman' name/logo are trademarked. Do not double-compress behind OmniRoute."
+    },
+    "gstack": {
+      "layer": "engineering-quality",
+      "action": "keep-synced",
+      "arena_fit": "apply-workflows-and-adapt",
+      "replacement": null,
+      "note": "v1.110.1.0: /review, /qa, /gstack-ship, /office-hours, Core-10 + opt-in design/release/ops/dev-tools packs, browse + make-pdf binaries, 2KB agents-digest/gstack-AGENTS.md for no-install hosts. Full setup needs Bun >=1.4.2; hooks enforce blocks only on Claude Code/Codex, advisory elsewhere."
+    },
+    "andrej-karpathy-skills": {
+      "layer": "engineering-behavior",
+      "action": "reference-only",
+      "arena_fit": "apply-principles",
+      "replacement": null,
+      "note": "Four behavior sections (think before coding, simplicity, surgical edits, goal-driven verification). No LICENSE file: read and apply the ideas, but do not redistribute the text verbatim inside resold/commercial templates without permission."
+    },
+    "OpenHands": {
+      "layer": "agent-harness",
+      "action": "keep-synced",
+      "arena_fit": "configure-and-self-host",
+      "replacement": null,
+      "note": "main is now Agent Canvas v1.51.0: self-hosted control center for OpenHands + Claude Code/Codex/Gemini/Pi/OpenCode over ACP, with scheduled/webhook automations (GitHub, Linear, Slack, Notion). Needs Node 24+ and uv, or Docker; sandbox isolation requires Docker/VM/cloud backend."
+    },
+    "starnet": {
+      "layer": "agent-harness",
+      "action": "keep-synced",
+      "arena_fit": "run-sidecar-and-adapt",
+      "replacement": null,
+      "note": "Local-first Node sidecar (zero runtime deps) + vanilla JS pixel-art station + Tauri shell; rooms/hallways/objects map to capability grants, OUTBOX deliverables, Night Shift, chat channels, MCP. Fork is on feat/harness-backend at v0.12.4; MIT code only — StarNet name/logo/sprites require rebranding."
+    },
+    "E2B": {
+      "layer": "sandbox-infrastructure",
+      "action": "keep-synced",
+      "arena_fit": "build-with-sdks",
+      "replacement": null,
+      "note": "Apache-2.0 monorepo: JS/Python Sandbox SDKs, Code Interpreter, Desktop SDKs (packages/desktop-js, packages/desktop-python), templates, skills. Needs E2B_API_KEY for cloud sandboxes or self-hosted E2B infra; use it inside apps/agents you ship when untrusted code must run outside your machine."
+    },
+    "desktop": {
+      "layer": "sandbox-infrastructure",
+      "action": "consolidate",
+      "arena_fit": "template-reference",
+      "replacement": "e2b-dev/E2B",
+      "note": "Upstream README states @e2b/desktop and e2b-desktop SDK sources moved into e2b-dev/E2B; this repo now keeps only the desktop sandbox template and examples (mouse/keyboard/window/screenshot/authenticated VNC-style streaming). Track E2B monorepo as source of truth."
+    },
+    "firecrawl": {
+      "layer": "web-knowledge",
+      "action": "keep-synced",
+      "arena_fit": "use-cli-sdks-and-skills",
+      "replacement": null,
+      "note": "Scrape/crawl/map/batch + PDF/Office parsing; Firecrawl Local (Rust binary, port 3002) + Cloud (search, Interact, Agent, Monitor, Alexandria; keyless limited tier) + full self-host (Docker Compose: Redis, Postgres, playwright-service, nuq-postgres). Root is AGPL-3.0; JS/Python SDKs are MIT; Alexandria is cloud-only."
+    },
+    "firecrawl-mcp-server": {
+      "layer": "web-knowledge",
+      "action": "keep-synced",
+      "arena_fit": "configure-for-mcp-clients",
+      "replacement": null,
+      "note": "MIT TypeScript MCP wrapper for Firecrawl Cloud or self-hosted API: scrape, map, search (+developer/gov/scientific indexes), crawl, parse, extract, agent, interact, monitor, research, Alexandria/jobs/shopping/enrich, usage & feedback tools. Overlaps Arena's built-in web_search/fetch_page inside this sandbox; most valuable in your own MCP clients or deployed agents."
+    },
+    "context7": {
+      "layer": "library-docs",
+      "action": "keep-synced",
+      "arena_fit": "use-cli-or-pin-docs",
+      "replacement": null,
+      "note": "Version-specific library docs via ctx7 CLI + skill (Node >=22.13) or MCP (resolve-library-id, query-docs), plus TS SDK and Vercel AI SDK tools. Free API key raises rate limits. Repo default branch is master. In Arena sandbox bash, context7.com is outside the network allowlist; use web_search/fetch_page here and ctx7 in local/CI/deployed agents."
+    },
+    "playwright-mcp": {
+      "layer": "browser-automation",
+      "action": "keep-synced",
+      "arena_fit": "run-for-local-qa",
+      "replacement": null,
+      "note": "v0.0.86 (Node >=20): accessibility-tree browser tools (deterministic, no vision model required). Microsoft README points coding agents toward microsoft/playwright-cli (CLI+SKILLs) for lower token/schema overhead, and MCP for stateful exploratory/self-healing loops."
+    },
+    "browser-use": {
+      "layer": "browser-automation",
+      "action": "keep-synced",
+      "arena_fit": "write-scripts-and-skills",
+      "replacement": null,
+      "note": "v1.0.12 (Python >=3.11,<4.0): raw-CDP stealth browser agent via browser-harness + pydantic-ai, CLI/TUI, --cli-mcp, local Chrome or Cloud V4 ($1 signup credit), skills for cloud/open-source/qa/remote-browser/x402. Needs an LLM key (can point OpenAI-compatible base_url at OmniRoute) and outbound web access."
+    },
+    "servers": {
+      "layer": "mcp-reference",
+      "action": "reference-only",
+      "arena_fit": "study-and-prototype",
+      "replacement": null,
+      "note": "Official MCP reference implementations only: everything, fetch, filesystem, git, memory, sequentialthinking, time (stdio + Streamable HTTP). README warns they are educational, not production-hardened. GitHub/Postgres/Puppeteer/Brave/Slack/Google Drive moved to servers-archived or official vendor servers; browse registry.modelcontextprotocol.io for production servers. MIT + Apache-2.0 for new contributions."
+    },
+    "awesome-mcp-servers": {
+      "layer": "discovery-catalog",
+      "action": "reference-only",
+      "arena_fit": "search-catalog",
+      "replacement": null,
+      "note": "MIT curated catalog (~1,400 link entries) of self-hosted/installable MCP servers by domain, language, cloud/local scope and OS, synced with Glama directory. Treat third-party entries as untrusted until code/auth/permissions are reviewed."
+    },
+    "awesome-remote-mcp-servers": {
+      "layer": "discovery-catalog",
+      "action": "reference-only",
+      "arena_fit": "search-catalog",
+      "replacement": null,
+      "note": "MIT curated catalog of hosted remote MCP endpoints (URL + OAuth/API key; listed only after answering MCP initialize), including official Linear, Supabase (mcp.supabase.com/mcp) and Vercel (mcp.vercel.com) endpoints. In Arena, Gmail/Linear/Supabase/Vercel are already available as native connectors."
+    },
+    "marketingskills": {
+      "layer": "growth-marketing",
+      "action": "keep-synced",
+      "arena_fit": "apply-skills-directly",
+      "replacement": null,
+      "note": "53 MIT skills anchored on product-marketing: CRO, copywriting/editing, SEO/AI-SEO/programmatic-SEO/schema, ads & ad-creative, analytics/attribution/ab-testing, cold-email/prospecting, pricing/offers/paywalls/onboarding/churn/referrals/launch/PR/ASO/revops, plus optional scoped tool/MCP integrations. Upstream 2.14.53 fixes duplicate version keys in plugin manifests and expands outbound experiments."
+    },
+    "taste-skill": {
+      "layer": "design-frontend",
+      "action": "keep-synced",
+      "arena_fit": "run-scripts-and-gates",
+      "replacement": null,
+      "note": "v2.5 single skill design-taste-frontend (skills/taste-skill): business-type classification (software/gaming/tech/product/service/place), dealt palettes/type/11 hero layouts, real UI fragments/diagrams/vetted Commons+Unsplash photos with footer credits, WebGL capped to tech/software/gaming, copy-lint + headless-Chrome consistency/perf/screenshot gates at 1440/1024/820/768/390. Node 22+, Chrome/Chromium, optional ffmpeg; no API keys."
+    },
+    "nextlevelbuilder-ui-ux-pro-max-skill-Public": {
+      "layer": "design-system",
+      "action": "replace-mirror",
+      "arena_fit": "replace-with-official",
+      "replacement": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "note": "Fork of ganavisk's March 2026 public mirror (v2.0-era: 67 styles, 161 product rules/palettes, 57 font pairings, 25 charts, 99 UX rules, 13 stacks, BM25 search.py) with source still packed in ui-ux-pro-max-skill-main.zip. Official nextlevelbuilder/ui-ux-pro-max-skill is at v2.15.0 (~161.9k stars, actively updated) with uipro-cli; track official upstream instead."
+    },
+    "rubypowers": {
+      "layer": "ruby-rails-workflow",
+      "action": "keep-synced",
+      "arena_fit": "apply-when-ruby-rails",
+      "replacement": null,
+      "note": "v8.0.0 MIT Rails-focused fork of obra/superpowers (36 skills): spec brainstorming, bite-size plan sign-off, red/green TDD with Minitest+fixtures (no RSpec/Capybara), subagent-driven development, worktrees/sqlite-worktrees, code review, Brakeman, Sandi Metz rules, 37signals/Fizzy patterns, Hotwire Club Turbo/Stimulus, Rails/Ruby upgrades, conventional Ruby commits."
+    },
+    "Dr.-Banner": {
+      "layer": "creative-automation",
+      "action": "repair-patch",
+      "arena_fit": "patched-in-upgrade-pack",
+      "replacement": null,
+      "note": "Fork of raingurutrowel/ai-ad-banner-creative-generator (0 stars). SECURITY: root index.html poses as 'Release Hub - Windows Installer v2.4.1' (145 MB, 'Digitally signed') and auto-redirects after 8s / on click to external https://gitscore.cc — do not download binaries from it. README advertises .exe + GPU diffusion, but code is v0.6.3 Python (~24KB) and cannot run: config_loader.py truncated mid-statement at 'caps = raw', missing utils/{logging_setup,manifest_io,timer}.py, missing extensions/, caps built from dict keys, presets.toml unloaded, --workspace reused sys.path plugins, zero-height text boxes passed QA empty, no tests/. Repaired & upgraded to v0.7.0 (52 pytest + Ruff + mypy clean, redirect removed) in upgrades/dr-banner/."
+    },
+    "video-use": {
+      "layer": "video-editing",
+      "action": "keep-synced",
+      "arena_fit": "adapt-edl-workflow",
+      "replacement": null,
+      "note": "MIT skill + Python helpers (transcribe, pack_transcripts, timeline_view, render, grade; optional manim-video): ElevenLabs Scribe word timestamps + diarization + audio events packed to ~12KB text, on-demand filmstrip/waveform PNGs, ask->confirm->EDL->ffmpeg render->cut-boundary self-eval (max 3 retries). Needs ffmpeg, Python >=3.10, ELEVENLABS_API_KEY (optional yt-dlp)."
+    },
+    "vision": {
+      "layer": "motion-compositions",
+      "action": "keep-synced",
+      "arena_fit": "remix-compositions",
+      "replacement": null,
+      "note": "Fork of heygen-com/hyperframes-launches: 20 standalone HyperFrames HTML/CSS/JS launch-video compositions (STORYBOARD.md + meta.json + compositions/ + LFS assets), previewed/rendered with HyperFrames CLI. Code/docs Apache-2.0; bundled media, logos, fonts and HeyGen/third-party trademarks are NOT Apache-licensed — replace assets before commercial reuse. Uses Git LFS."
+    },
+    "awesome-prompts": {
+      "layer": "browser-prompts",
+      "action": "reference-only",
+      "arena_fit": "adapt-prompt-patterns",
+      "replacement": null,
+      "note": "browser-use/awesome-prompts (last upstream push 2025-03-26): ~40+ task prompt templates across research, e-commerce, data extraction, job applications, social, form filling, QA and multi-step workflows, with structured-output/checklist patterns. No LICENSE file: use as task-framing inspiration rather than copying verbatim into commercial products."
+    }
+  }
+}
