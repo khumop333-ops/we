@@ -1,0 +1,548 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-10T10:27:36+00:00",
+  "repo": "/home/user/we",
+  "branch": "arena/da50cbf6-we",
+  "head_sha": "1a6d9d1aea7022ee76a4806537c09d62da62566d",
+  "base_ref": "1a6d9d1aea7022ee76a4806537c09d62da62566d",
+  "merge_base": "1a6d9d1aea7022ee76a4806537c09d62da62566d",
+  "worktree_clean": false,
+  "diff_mode": "working-tree vs 1a6d9d1aea7022ee76a4806537c09d62da62566d + untracked",
+  "verdict": "PASS",
+  "receipt_sha256": "d3d9373d9bafa442bc1177a16ecc68e09502255c6f345ab284e2741dbb6a5736",
+  "files_changed": 111,
+  "insertions": 29685,
+  "deletions": 124,
+  "name_status": [
+    {
+      "status": "D",
+      "path": "BUILD_PLAN.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "AGENTS.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/.gitignore"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/AGENTS.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/FORKS_AUDIT.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/README.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/mcp/README.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/mcp/claude-code.mcp.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/mcp/codex.mcp.toml"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/mcp/cursor.mcp.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/mcp/openhands.mcp.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/mcp/starnet.connectors.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/reports/dr-banner-publish-plan.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/reports/forks.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/reports/forks.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/reports/pr-receipt.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/reports/pr-receipt.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/reports/remote-status.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/reports/remote-status.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/scripts/cmd_guard.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/scripts/fork_audit.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/scripts/pr_receipt.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/scripts/publish_dr_banner.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/scripts/route_task.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/scripts/validate_pack.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/skill-triggers.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/stack-rules.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/templates/AGENTS.router.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/templates/PULL_REQUEST_TEMPLATE.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/tests/agent_stack_support.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/tests/test_cmd_guard.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/tests/test_fork_audit.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/tests/test_pr_receipt.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/tests/test_publish_dr_banner.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/tests/test_route_task.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/tests/test_validate_pack.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/README.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/UPGRADE_PR.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/dr-banner-v0.7.0.patch"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/.github/workflows/ci.yml"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/.gitignore"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/CONTRIBUTING.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/LICENSE"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/README.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/SECURITY.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/assets/banner.png"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/assets/brand_kits/example-client.toml"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/config/plugins.toml"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/config/presets.toml"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/contracts/__init__.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/contracts/errors.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/contracts/plugin_contract.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/contracts/render_contract.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/core/__init__.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/core/context.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/core/host.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/core/loader.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/core/registry.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/examples/brief.example.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/examples/offers.example.csv"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/__init__.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_brandkit/__init__.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_brandkit/manifest.toml"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_brandkit/plugin.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_copygen/__init__.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_copygen/manifest.toml"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_copygen/plugin.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_exporter/__init__.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_exporter/manifest.toml"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_exporter/plugin.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_styler/__init__.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_styler/manifest.toml"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/extensions/ad_creative_styler/plugin.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/handlers/__init__.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/handlers/copy_handler.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/handlers/render_handler.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/index.html"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/models/__init__.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/models/brand_kit.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/models/brief.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/pyproject.toml"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/services/__init__.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/services/asset_store.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/services/canvas_composer.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/services/qa.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/services/render_pipeline.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/services/variant_planner.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/tests/conftest.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/tests/test_color_and_textfit.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/tests/test_config_and_manifests.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/tests/test_pipeline_and_qa.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/tests/test_sandbox_and_loader.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/utils/__init__.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/utils/color.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/utils/config_loader.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/utils/logging_setup.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/utils/manifest_io.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/utils/text_fit.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/repo/utils/timer.py"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/all-QA_REPORT.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/all-manifest.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/feed-square_1080x1080_vA_f2ad20f93f9d.png"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/gdn-QA_REPORT.md"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/gdn-manifest.json"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/leaderboard_728x90_vA_46c38af7f998.png"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/link-landscape_1200x628_vA_cf2ff39fb458.png"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/medium-rectangle_300x250_vA_0ea3f374ee8a.webp"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/medium-rectangle_300x250_vA_682f1fd1b092.png"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/single-image-16x9_1600x900_vA_91fc0ff4e856.png"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/story-vertical_1080x1920_vA_99399f35b7a2.png"
+    },
+    {
+      "status": "A (untracked)",
+      "path": "agent-stack/upgrades/dr-banner/samples/wide-skyscraper_160x600_vA_c03a0073c814.png"
+    }
+  ],
+  "checks": [
+    {
+      "name": "agent-stack-tests",
+      "command": "python3 -m unittest discover -s agent-stack/tests",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 549,
+      "guard_verdict": "ALLOW",
+      "output_tail": "[stderr]\n....................................\n----------------------------------------------------------------------\nRan 36 tests in 0.461s\n\nOK"
+    },
+    {
+      "name": "pack-validate",
+      "command": "python3 agent-stack/scripts/validate_pack.py",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 62,
+      "guard_verdict": "ALLOW",
+      "output_tail": "agent-stack pack: 109 files, 21 JSON/TOML parsed, 34 relative links checked, locked-files check=off -> PASS"
+    },
+    {
+      "name": "agent-stack-ruff-bugs",
+      "command": "/tmp/dr-banner-venv/bin/ruff check --isolated --select F,E9,B agent-stack/scripts agent-stack/tests",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 8,
+      "guard_verdict": "ALLOW",
+      "output_tail": "All checks passed!"
+    },
+    {
+      "name": "route-task-smoke",
+      "command": "python3 agent-stack/scripts/route_task.py 'Landing page copy + JSON-LD + 300x250 GDN banner ads in Linear' --repo-root /home/user/we --json",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 173,
+      "guard_verdict": "ALLOW",
+      "output_tail": " redirect to https://gitscore.cc). Use ONLY repaired agent-stack/upgrades/dr-banner/repo; visual/legal/network-spec review still required.\",\n      \"license\": \"MIT\"\n    },\n    {\n      \"id\": \"marketingskills\",\n      \"mode\": \"rules\",\n      \"score\": 8,\n      \"summary\": \"53 MIT growth skills: positioning, CRO, copy, SEO/AI-SEO/schema, ads, lifecycle, pricing, launches.\",\n      \"fork\": \"khumop333-ops/marketingskills\",\n      \"also_covers\": [],\n      \"source\": \"coreyhaines31/marketingskills\",\n      \"ref\": \"e3c5fbbd53ff1d45fd9e868025a78f23064383e3\",\n      \"matched\": [\n        \"landing page copy\",\n        \"json-ld\"\n      ],\n      \"repo_signals\": [],\n      \"read\": [\n        \"skills/product-marketing/SKILL.md\",\n        \"skills/cro/SKILL.md\",\n        \"skills/copywriting/SKILL.md\",\n        \"skills/schema/SKILL.md\"\n      ],\n      \"needs\": [\n        \"Fork is -17 behind upstream v2.14.53 (FF blocked by integration 403); reading upstream SHA above is read-only\",\n        \"Optional ad/CRM/analytics tools need own credentials\"\n      ],\n      \"guardrail\": \"NEVER invent prices, discounts, customer counts, testimonials, or regulated-product claims; drafts/messages wait for user approval.\",\n      \"license\": \"MIT\"\n    }\n  ],\n  \"plan_for_host\": [],\n  \"reference\": [],\n  \"native_first\": [\n    {\n      \"id\": \"linear\",\n      \"use\": \"Arena native linear connector (list/get IDs first)\",\n      \"avoid\": \"Extra Linear MCP proxy inside Arena\",\n      \"matched\": [\n        \"linear\"\n      ]\n    }\n  ],\n  \"warnings\": [],\n  \"stack_line\": \"Stack: now=[dr-banner, marketingskills] host-plan=[-] ref=[-] native=[linear]\"\n}"
+    },
+    {
+      "name": "dr-banner-pytest",
+      "command": "cd agent-stack/upgrades/dr-banner/repo && /tmp/dr-banner-venv/bin/pytest -q",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 4149,
+      "guard_verdict": "ALLOW",
+      "output_tail": "....................................................                     [100%]\n52 passed in 3.88s"
+    },
+    {
+      "name": "dr-banner-ruff",
+      "command": "cd agent-stack/upgrades/dr-banner/repo && /tmp/dr-banner-venv/bin/ruff check . && /tmp/dr-banner-venv/bin/ruff format --check .",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 17,
+      "guard_verdict": "ALLOW",
+      "output_tail": "All checks passed!\n45 files already formatted"
+    },
+    {
+      "name": "dr-banner-mypy",
+      "command": "cd agent-stack/upgrades/dr-banner/repo && /tmp/dr-banner-venv/bin/mypy core contracts handlers services models utils extensions",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 178,
+      "guard_verdict": "ALLOW",
+      "output_tail": "Success: no issues found in 37 source files"
+    }
+  ],
+  "hygiene": [
+    {
+      "rule_id": "debug-leftover",
+      "severity": "info",
+      "path": "agent-stack/scripts/pr_receipt.py",
+      "line": 99,
+      "detail": "debug statement in non-test code"
+    }
+  ],
+  "boundaries": [
+    "Dev tools ran from /tmp/dr-banner-venv (Python 3.11, Pillow 13.0.0, Pydantic 2.14.4, pytest 9.2.0, ruff 0.17.6, mypy 2.4.1).",
+    "Per user decision (2026-12-10): removed old site build-plan file locally (recoverable via git show 1a6d9d1:BUILD_PLAN.md), stripped its locks from agent-stack/, made validate_pack locking opt-in (--base + --lock-file), and added root /AGENTS.md; root README.md kept as '# we'.",
+    "route_task.py live end-to-end --fetch verified against GitHub Contents API (marketingskills 8 SKILL.md files 110,281 B + taste-skill 30,970 B + local Dr.-Banner docs 16,376 B, 0 clones).",
+    "Approved remote sync (marketingskills, starnet) & Dr.-Banner fork update attempted/planned: writes blocked at backup POST /git/refs by 403 Resource not accessible by integration; live SHAs verified unchanged; see agent-stack/reports/remote-status.md.",
+    "Dr.-Banner publish_dr_banner tested against in-memory Git Data fake + live read-only dry-run (57 upserts / 0 deletes / 3 unchanged); live Git Data write path not executed due to integration contents:write scope.",
+    "No real-browser/multi-viewport check, Docker/Safe Cell run, paid external API call, or cross-OS font byte-identity run was executed.",
+    "No real-browser / multi-viewport UI check was declared in this run.",
+    "Single-agent evidence run: no independent second-model review was executed unless listed above.",
+    "No database RLS / authorization probe was declared.",
+    "Includes untracked (never-staged) files in worktree scope: stage/commit before merge so the PR diff matches."
+  ]
+}

@@ -1,0 +1,7 @@
+[plugin]
+name = "ad_creative_styler"
+version = "0.7.0"
+api_version = "0.7"
+description = "Code-defined style presets using generic font tokens (no font download required)"
+capabilities = []
+hooks = ["preset:swiss_grid", "preset:warm_editorial"]

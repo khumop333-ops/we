@@ -1,0 +1,2144 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-10T08:00:47+00:00",
+  "host_version": "0.7.0",
+  "items": [
+    {
+      "bytes": 8564,
+      "copy": {
+        "cta": "Book a check",
+        "headline": "Ready for the morning commute?",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 27,
+      "file": "acme-tuneup-json/medium-rectangle_300x250_vA_0ea3f374ee8a.webp",
+      "format": "webp",
+      "height": 250,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/medium-rectangle_300x250_vA_0ea3f374ee8a.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.541,
+          "passed": true,
+          "unique_sampled_colors": 323
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#424A47",
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "brand",
+            "min_ratio": 4.5,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          },
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 8564,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 7,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 15,
+          "bottom_ui_clear": 0,
+          "left": 15,
+          "right": 15,
+          "top": 15,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "brand": {
+            "block_height_px": 16,
+            "box_height_px": 16,
+            "box_width_px": 257,
+            "fits": true,
+            "font_size_px": 13,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 137,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "cta": {
+            "block_height_px": 13,
+            "box_height_px": 18,
+            "box_width_px": 82,
+            "fits": true,
+            "font_size_px": 11,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 82,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 54,
+            "box_height_px": 62,
+            "box_width_px": 270,
+            "fits": true,
+            "font_size_px": 24,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 258,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 10,
+            "box_height_px": 21,
+            "box_width_px": 270,
+            "fits": true,
+            "font_size_px": 8,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 202,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 28,
+            "box_height_px": 40,
+            "box_width_px": 270,
+            "fits": true,
+            "font_size_px": 12,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 266,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#424A47', '#FFFFFF']"
+        ]
+      },
+      "request_id": "0ea3f374ee8a",
+      "seed": 6767,
+      "sha256": "f2e5a390f0a41984dc3aedc85897c05e03f08733900266c5b7c41f90107901f6",
+      "slot": "medium-rectangle",
+      "variant": "A",
+      "width": 300
+    },
+    {
+      "bytes": 10244,
+      "copy": {
+        "cta": "Book a check",
+        "headline": "Ready for the morning commute?",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 9,
+      "file": "acme-tuneup-json/large-rectangle_336x280_vA_2e6bb4bba735.webp",
+      "format": "webp",
+      "height": 280,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/large-rectangle_336x280_vA_2e6bb4bba735.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.559,
+          "passed": true,
+          "unique_sampled_colors": 330
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#424A47",
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "brand",
+            "min_ratio": 4.5,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          },
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 10244,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 7,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 17,
+          "bottom_ui_clear": 0,
+          "left": 17,
+          "right": 17,
+          "top": 17,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "brand": {
+            "block_height_px": 17,
+            "box_height_px": 17,
+            "box_width_px": 289,
+            "fits": true,
+            "font_size_px": 14,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 148,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "cta": {
+            "block_height_px": 16,
+            "box_height_px": 19,
+            "box_width_px": 99,
+            "fits": true,
+            "font_size_px": 13,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 99,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 62,
+            "box_height_px": 66,
+            "box_width_px": 302,
+            "fits": true,
+            "font_size_px": 27,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 292,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 11,
+            "box_height_px": 23,
+            "box_width_px": 302,
+            "fits": true,
+            "font_size_px": 9,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 235,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 34,
+            "box_height_px": 45,
+            "box_width_px": 302,
+            "fits": true,
+            "font_size_px": 14,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 253,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#424A47', '#FFFFFF']"
+        ]
+      },
+      "request_id": "2e6bb4bba735",
+      "seed": 6767,
+      "sha256": "2e67ab5813f869d36fc883b2e80883c8eef0ce1d34943f546e120417c777dd1f",
+      "slot": "large-rectangle",
+      "variant": "A",
+      "width": 336
+    },
+    {
+      "bytes": 9116,
+      "copy": {
+        "cta": "Book a check",
+        "headline": "Ready for the morning commute?",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 9,
+      "file": "acme-tuneup-json/leaderboard_728x90_vA_5d4d7edde1cf.webp",
+      "format": "webp",
+      "height": 90,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/leaderboard_728x90_vA_5d4d7edde1cf.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.355,
+          "passed": true,
+          "unique_sampled_colors": 355
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 9116,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 5,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 12,
+          "bottom_ui_clear": 0,
+          "left": 22,
+          "right": 22,
+          "top": 12,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "cta": {
+            "block_height_px": 20,
+            "box_height_px": 27,
+            "box_width_px": 126,
+            "fits": true,
+            "font_size_px": 17,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 126,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 29,
+            "box_height_px": 29,
+            "box_width_px": 509,
+            "fits": true,
+            "font_size_px": 26,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 494,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 13,
+            "box_height_px": 16,
+            "box_width_px": 509,
+            "fits": true,
+            "font_size_px": 11,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 283,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 14,
+            "box_height_px": 15,
+            "box_width_px": 509,
+            "fits": true,
+            "font_size_px": 12,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 332,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#FFFFFF']"
+        ]
+      },
+      "request_id": "5d4d7edde1cf",
+      "seed": 6767,
+      "sha256": "713d8c7a7b145b10e2348f3fd114ab5fcfbbcd6e18fc86681629cae6c941ff1f",
+      "slot": "leaderboard",
+      "variant": "A",
+      "width": 728
+    },
+    {
+      "bytes": 10894,
+      "copy": {
+        "cta": "Book a check",
+        "headline": "Ready for the morning commute?",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 15,
+      "file": "acme-tuneup-json/billboard_970x250_vA_af29509bbec7.webp",
+      "format": "webp",
+      "height": 250,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/billboard_970x250_vA_af29509bbec7.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.154,
+          "passed": true,
+          "unique_sampled_colors": 201
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 10894,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 5,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 22,
+          "bottom_ui_clear": 0,
+          "left": 29,
+          "right": 29,
+          "top": 22,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "cta": {
+            "block_height_px": 21,
+            "box_height_px": 32,
+            "box_width_px": 172,
+            "fits": true,
+            "font_size_px": 18,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 133,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 33,
+            "box_height_px": 116,
+            "box_width_px": 683,
+            "fits": true,
+            "font_size_px": 30,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 561,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 13,
+            "box_height_px": 16,
+            "box_width_px": 683,
+            "fits": true,
+            "font_size_px": 11,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 283,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 18,
+            "box_height_px": 68,
+            "box_width_px": 683,
+            "fits": true,
+            "font_size_px": 15,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 416,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#FFFFFF']"
+        ]
+      },
+      "request_id": "af29509bbec7",
+      "seed": 6767,
+      "sha256": "baa80f5f82478e1386b1c0f6ddb677eb743c01440be9269f4fc2d58e42a19873",
+      "slot": "billboard",
+      "variant": "A",
+      "width": 970
+    },
+    {
+      "bytes": 10344,
+      "copy": {
+        "cta": "Book a check",
+        "headline": "Ready for the morning commute?",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 10,
+      "file": "acme-tuneup-json/wide-skyscraper_160x600_vA_fda35945d8f1.webp",
+      "format": "webp",
+      "height": 600,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/wide-skyscraper_160x600_vA_fda35945d8f1.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.625,
+          "passed": true,
+          "unique_sampled_colors": 427
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#424A47",
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "brand",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          },
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 10344,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 7,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 10,
+          "bottom_ui_clear": 0,
+          "left": 10,
+          "right": 10,
+          "top": 3,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "brand": {
+            "block_height_px": 13,
+            "box_height_px": 27,
+            "box_width_px": 118,
+            "fits": true,
+            "font_size_px": 11,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 118,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "cta": {
+            "block_height_px": 36,
+            "box_height_px": 36,
+            "box_width_px": 96,
+            "fits": true,
+            "font_size_px": 15,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 56,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 108,
+            "box_height_px": 232,
+            "box_width_px": 140,
+            "fits": true,
+            "font_size_px": 24,
+            "font_source": "system",
+            "lines": 4,
+            "max_line_width_px": 138,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 24,
+            "box_height_px": 34,
+            "box_width_px": 140,
+            "fits": true,
+            "font_size_px": 10,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 138,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 51,
+            "box_height_px": 124,
+            "box_width_px": 140,
+            "fits": true,
+            "font_size_px": 14,
+            "font_source": "system",
+            "lines": 3,
+            "max_line_width_px": 132,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#424A47', '#FFFFFF']"
+        ]
+      },
+      "request_id": "fda35945d8f1",
+      "seed": 6767,
+      "sha256": "24890cdf08b2545121798dedb5e1404c062feb13c9a075edf3994086d7898c79",
+      "slot": "wide-skyscraper",
+      "variant": "A",
+      "width": 160
+    },
+    {
+      "bytes": 11316,
+      "copy": {
+        "cta": "Book a check",
+        "headline": "Ready for the morning commute?",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 12,
+      "file": "acme-tuneup-json/half-page_300x600_vA_281bc2f5d724.webp",
+      "format": "webp",
+      "height": 600,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/half-page_300x600_vA_281bc2f5d724.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.53,
+          "passed": true,
+          "unique_sampled_colors": 338
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#424A47",
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "brand",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          },
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 11316,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 7,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 18,
+          "bottom_ui_clear": 0,
+          "left": 18,
+          "right": 18,
+          "top": 3,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "brand": {
+            "block_height_px": 18,
+            "box_height_px": 27,
+            "box_width_px": 242,
+            "fits": true,
+            "font_size_px": 15,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 157,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "cta": {
+            "block_height_px": 21,
+            "box_height_px": 36,
+            "box_width_px": 220,
+            "fits": true,
+            "font_size_px": 18,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 133,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 54,
+            "box_height_px": 237,
+            "box_width_px": 264,
+            "fits": true,
+            "font_size_px": 24,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 258,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 12,
+            "box_height_px": 34,
+            "box_width_px": 264,
+            "fits": true,
+            "font_size_px": 10,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 245,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 34,
+            "box_height_px": 119,
+            "box_width_px": 264,
+            "fits": true,
+            "font_size_px": 14,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 253,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#424A47', '#FFFFFF']"
+        ]
+      },
+      "request_id": "281bc2f5d724",
+      "seed": 6767,
+      "sha256": "e71b3fd17133221bfe26e6b396dfda368232503bd5142423e0fc9a4b28d48739",
+      "slot": "half-page",
+      "variant": "A",
+      "width": 300
+    },
+    {
+      "bytes": 8772,
+      "copy": {
+        "cta": "Check availability",
+        "headline": "Free brake check with your full service",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 8,
+      "file": "acme-tuneup-json/medium-rectangle_300x250_vB_63416a26eea9.webp",
+      "format": "webp",
+      "height": 250,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/medium-rectangle_300x250_vB_63416a26eea9.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.563,
+          "passed": true,
+          "unique_sampled_colors": 320
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#424A47",
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "brand",
+            "min_ratio": 4.5,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          },
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 8772,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 7,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 15,
+          "bottom_ui_clear": 0,
+          "left": 15,
+          "right": 15,
+          "top": 15,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "brand": {
+            "block_height_px": 16,
+            "box_height_px": 16,
+            "box_width_px": 257,
+            "fits": true,
+            "font_size_px": 13,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 137,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "cta": {
+            "block_height_px": 13,
+            "box_height_px": 18,
+            "box_width_px": 109,
+            "fits": true,
+            "font_size_px": 11,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 109,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 50,
+            "box_height_px": 62,
+            "box_width_px": 270,
+            "fits": true,
+            "font_size_px": 22,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 266,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 10,
+            "box_height_px": 21,
+            "box_width_px": 270,
+            "fits": true,
+            "font_size_px": 8,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 202,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 28,
+            "box_height_px": 40,
+            "box_width_px": 270,
+            "fits": true,
+            "font_size_px": 12,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 266,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#424A47', '#FFFFFF']"
+        ]
+      },
+      "request_id": "63416a26eea9",
+      "seed": 6767,
+      "sha256": "932562d292fc0f5f8da059d4383688b57e47c0b681351a0f209f9779bff7ec17",
+      "slot": "medium-rectangle",
+      "variant": "B",
+      "width": 300
+    },
+    {
+      "bytes": 10542,
+      "copy": {
+        "cta": "Check availability",
+        "headline": "Free brake check with your full service",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 9,
+      "file": "acme-tuneup-json/large-rectangle_336x280_vB_1078d56e227d.webp",
+      "format": "webp",
+      "height": 280,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/large-rectangle_336x280_vB_1078d56e227d.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.584,
+          "passed": true,
+          "unique_sampled_colors": 314
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#424A47",
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "brand",
+            "min_ratio": 4.5,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          },
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 10542,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 7,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 17,
+          "bottom_ui_clear": 0,
+          "left": 17,
+          "right": 17,
+          "top": 17,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "brand": {
+            "block_height_px": 17,
+            "box_height_px": 17,
+            "box_width_px": 289,
+            "fits": true,
+            "font_size_px": 14,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 148,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "cta": {
+            "block_height_px": 16,
+            "box_height_px": 19,
+            "box_width_px": 128,
+            "fits": true,
+            "font_size_px": 13,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 128,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 58,
+            "box_height_px": 66,
+            "box_width_px": 302,
+            "fits": true,
+            "font_size_px": 25,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 300,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 11,
+            "box_height_px": 23,
+            "box_width_px": 302,
+            "fits": true,
+            "font_size_px": 9,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 235,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 34,
+            "box_height_px": 45,
+            "box_width_px": 302,
+            "fits": true,
+            "font_size_px": 14,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 253,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#424A47', '#FFFFFF']"
+        ]
+      },
+      "request_id": "1078d56e227d",
+      "seed": 6767,
+      "sha256": "6dcc38c25d518e3aa52c21b0581742a541a9ada591096186cb165434c5512125",
+      "slot": "large-rectangle",
+      "variant": "B",
+      "width": 336
+    },
+    {
+      "bytes": 8748,
+      "copy": {
+        "cta": "Check availability",
+        "headline": "Free brake check with your full service",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 9,
+      "file": "acme-tuneup-json/leaderboard_728x90_vB_ace88362c312.webp",
+      "format": "webp",
+      "height": 90,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/leaderboard_728x90_vB_ace88362c312.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.339,
+          "passed": true,
+          "unique_sampled_colors": 335
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 8748,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 5,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 12,
+          "bottom_ui_clear": 0,
+          "left": 22,
+          "right": 22,
+          "top": 12,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "cta": {
+            "block_height_px": 14,
+            "box_height_px": 27,
+            "box_width_px": 126,
+            "fits": true,
+            "font_size_px": 12,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 120,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 26,
+            "box_height_px": 29,
+            "box_width_px": 509,
+            "fits": true,
+            "font_size_px": 23,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 506,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 13,
+            "box_height_px": 16,
+            "box_width_px": 509,
+            "fits": true,
+            "font_size_px": 11,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 283,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 14,
+            "box_height_px": 15,
+            "box_width_px": 509,
+            "fits": true,
+            "font_size_px": 12,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 332,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#FFFFFF']"
+        ]
+      },
+      "request_id": "ace88362c312",
+      "seed": 6767,
+      "sha256": "3a96ca5ceb31e745812c2641f5806af7992ceb08defac18616b7687c9a4d18ca",
+      "slot": "leaderboard",
+      "variant": "B",
+      "width": 728
+    },
+    {
+      "bytes": 11886,
+      "copy": {
+        "cta": "Check availability",
+        "headline": "Free brake check with your full service",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 16,
+      "file": "acme-tuneup-json/billboard_970x250_vB_1abdede610a3.webp",
+      "format": "webp",
+      "height": 250,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/billboard_970x250_vB_1abdede610a3.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.166,
+          "passed": true,
+          "unique_sampled_colors": 220
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 11886,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 5,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 22,
+          "bottom_ui_clear": 0,
+          "left": 29,
+          "right": 29,
+          "top": 22,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "cta": {
+            "block_height_px": 20,
+            "box_height_px": 32,
+            "box_width_px": 172,
+            "fits": true,
+            "font_size_px": 17,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 168,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 33,
+            "box_height_px": 116,
+            "box_width_px": 683,
+            "fits": true,
+            "font_size_px": 30,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 654,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 13,
+            "box_height_px": 16,
+            "box_width_px": 683,
+            "fits": true,
+            "font_size_px": 11,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 283,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 18,
+            "box_height_px": 68,
+            "box_width_px": 683,
+            "fits": true,
+            "font_size_px": 15,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 416,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#FFFFFF']"
+        ]
+      },
+      "request_id": "1abdede610a3",
+      "seed": 6767,
+      "sha256": "c58107c8b58dee28eff4feee1ef5b0c7580e1468ad969f3b0ae69493f21ef301",
+      "slot": "billboard",
+      "variant": "B",
+      "width": 970
+    },
+    {
+      "bytes": 10746,
+      "copy": {
+        "cta": "Check availability",
+        "headline": "Free brake check with your full service",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 10,
+      "file": "acme-tuneup-json/wide-skyscraper_160x600_vB_36e362ef5510.webp",
+      "format": "webp",
+      "height": 600,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/wide-skyscraper_160x600_vB_36e362ef5510.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.622,
+          "passed": true,
+          "unique_sampled_colors": 433
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#424A47",
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "brand",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          },
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 10746,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 7,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 10,
+          "bottom_ui_clear": 0,
+          "left": 10,
+          "right": 10,
+          "top": 3,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "brand": {
+            "block_height_px": 13,
+            "box_height_px": 27,
+            "box_width_px": 118,
+            "fits": true,
+            "font_size_px": 11,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 118,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "cta": {
+            "block_height_px": 36,
+            "box_height_px": 36,
+            "box_width_px": 96,
+            "fits": true,
+            "font_size_px": 15,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 93,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 100,
+            "box_height_px": 232,
+            "box_width_px": 140,
+            "fits": true,
+            "font_size_px": 22,
+            "font_source": "system",
+            "lines": 4,
+            "max_line_width_px": 136,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 24,
+            "box_height_px": 34,
+            "box_width_px": 140,
+            "fits": true,
+            "font_size_px": 10,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 138,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 51,
+            "box_height_px": 124,
+            "box_width_px": 140,
+            "fits": true,
+            "font_size_px": 14,
+            "font_source": "system",
+            "lines": 3,
+            "max_line_width_px": 132,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#424A47', '#FFFFFF']"
+        ]
+      },
+      "request_id": "36e362ef5510",
+      "seed": 6767,
+      "sha256": "2aaa814ea3deae729d49e7deebd0448cd1bd58fe8421495ec4025ebcf7434e8c",
+      "slot": "wide-skyscraper",
+      "variant": "B",
+      "width": 160
+    },
+    {
+      "bytes": 12350,
+      "copy": {
+        "cta": "Check availability",
+        "headline": "Free brake check with your full service",
+        "legal": "Fictional demo offer. In-store only; Ts & Cs apply.",
+        "subhead": "Book a commuter bike check at our Hatfield workshop."
+      },
+      "duration_ms": 13,
+      "file": "acme-tuneup-json/half-page_300x600_vB_597cde31e062.webp",
+      "format": "webp",
+      "height": 600,
+      "offer_id": "acme-tuneup-json",
+      "path": "/tmp/forks-audit/dr-banner-out/final-gdn/acme-tuneup-json/half-page_300x600_vB_597cde31e062.webp",
+      "qa": {
+        "blank_canvas": {
+          "non_background_ratio": 0.545,
+          "passed": true,
+          "unique_sampled_colors": 347
+        },
+        "brand_compliance": {
+          "locked": true,
+          "neutral_overrides": [
+            "#424A47",
+            "#FFFFFF"
+          ],
+          "palette": [
+            "#1F3A2E",
+            "#FAF9F5",
+            "#B45309",
+            "#1A2421"
+          ],
+          "passed": true
+        },
+        "contrast": [
+          {
+            "adjusted": false,
+            "background": "#1F3A2E",
+            "color": "#FFFFFF",
+            "element": "brand",
+            "min_ratio": 4.5,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 12.33
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "legal",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          },
+          {
+            "adjusted": false,
+            "background": "#B45309",
+            "color": "#FFFFFF",
+            "element": "cta",
+            "min_ratio": 3.0,
+            "original_color": "#FFFFFF",
+            "passed": true,
+            "ratio": 5.02
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#1A2421",
+            "element": "headline",
+            "min_ratio": 3.0,
+            "original_color": "#1A2421",
+            "passed": true,
+            "ratio": 15.12
+          },
+          {
+            "adjusted": false,
+            "background": "#FAF9F5",
+            "color": "#424A47",
+            "element": "subhead",
+            "min_ratio": 4.5,
+            "original_color": "#424A47",
+            "passed": true,
+            "ratio": 8.66
+          }
+        ],
+        "dropped_supplied_blocks": [],
+        "failures": [],
+        "file_weight": {
+          "bytes": 12350,
+          "cap_bytes": 153600,
+          "passed": true
+        },
+        "layout_bounds": {
+          "checked_boxes": 7,
+          "passed": true,
+          "violations": []
+        },
+        "passed": true,
+        "safe_area_px": {
+          "bottom": 18,
+          "bottom_ui_clear": 0,
+          "left": 18,
+          "right": 18,
+          "top": 3,
+          "top_ui_clear": 0
+        },
+        "text_fit": {
+          "brand": {
+            "block_height_px": 18,
+            "box_height_px": 27,
+            "box_width_px": 242,
+            "fits": true,
+            "font_size_px": 15,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 157,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "cta": {
+            "block_height_px": 21,
+            "box_height_px": 36,
+            "box_width_px": 220,
+            "fits": true,
+            "font_size_px": 18,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 179,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "headline": {
+            "block_height_px": 81,
+            "box_height_px": 237,
+            "box_width_px": 264,
+            "fits": true,
+            "font_size_px": 24,
+            "font_source": "system",
+            "lines": 3,
+            "max_line_width_px": 230,
+            "requested_font": "Sans-Bold",
+            "resolved_font": "DejaVuSans-Bold",
+            "truncated": false
+          },
+          "legal": {
+            "block_height_px": 12,
+            "box_height_px": 34,
+            "box_width_px": 264,
+            "fits": true,
+            "font_size_px": 10,
+            "font_source": "system",
+            "lines": 1,
+            "max_line_width_px": 245,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          },
+          "subhead": {
+            "block_height_px": 34,
+            "box_height_px": 119,
+            "box_width_px": 264,
+            "fits": true,
+            "font_size_px": 14,
+            "font_source": "system",
+            "lines": 2,
+            "max_line_width_px": 253,
+            "requested_font": "Sans-Regular",
+            "resolved_font": "DejaVuSans",
+            "truncated": false
+          }
+        },
+        "warnings": [
+          "brand-lock: neutral legibility colors used outside brand palette: ['#424A47', '#FFFFFF']"
+        ]
+      },
+      "request_id": "597cde31e062",
+      "seed": 6767,
+      "sha256": "b3a1a8e37325c6de73d4d6a6c0440261233cffeee22d3e71920e689b212d7af6",
+      "slot": "half-page",
+      "variant": "B",
+      "width": 300
+    }
+  ],
+  "reproducibility": {
+    "core_sha256": "c602bafc0cc171b978aa6f1310f854990bc48dbaf67882dc3a626d895adc4414",
+    "note": "Image bytes are deterministic for a fixed seed + brief + Pillow version + resolved fonts. Pin Pillow and bundle brand TTFs under assets/fonts/ for cross-machine byte identity; core_sha256 excludes wall-clock time and duration_ms is informational only."
+  },
+  "schema_version": "1.0",
+  "seed": 6767,
+  "summary": {
+    "brief_errors": 0,
+    "qa_failed": 0,
+    "qa_passed": 12,
+    "rendered": 12,
+    "warnings": 12
+  }
+}

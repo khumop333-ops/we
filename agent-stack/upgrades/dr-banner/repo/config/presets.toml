@@ -1,0 +1,27 @@
+# Built-in style presets loaded by the host before extensions start.
+# Font names are preferences: bundle TTF/OTF files under assets/fonts/<name>.ttf
+# to guarantee exact type; otherwise the resolver falls back and QA records it.
+
+[presets.flat_minimal]
+label = "Flat Minimal"
+style = "flat"
+palette = ["#0F172A", "#F8FAFC", "#0284C7", "#0F172A"]
+headline_font = "Sans-Bold"
+body_font = "Sans-Regular"
+corner_radius = 10
+
+[presets.bold_retail]
+label = "Bold Retail"
+style = "bold"
+palette = ["#B91C1C", "#FFFBEB", "#FACC15", "#111827"]
+headline_font = "Sans-Bold"
+body_font = "Sans-Regular"
+corner_radius = 4
+
+[presets.soft_gradient]
+label = "Soft Gradient"
+style = "soft_gradient"
+palette = ["#312E81", "#F5F3FF", "#4F46E5", "#1E1B4B"]
+headline_font = "Sans-Bold"
+body_font = "Sans-Regular"
+corner_radius = 16

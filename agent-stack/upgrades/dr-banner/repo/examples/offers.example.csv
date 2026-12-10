@@ -1,0 +1,3 @@
+offer_id,headline,subhead,offer,audience,cta,legal,alt_headline,alt_cta,brand_kit,preset,ab_test
+acme-tuneup,Ready for the morning commute?,Book a commuter bike check at our Hatfield workshop.,Free brake check with any full service in June.,Pretoria commuters,Book a check,"Fictional demo offer. In-store only; Ts & Cs apply.",Free brake check with your full service,Check availability,example-client,flat_minimal,true
+northstar-launch,Ship every client brief on brand,Batch-size banner sets with locked palettes and built-in contrast QA.,Start with one CSV and export every placement.,indie studios,See how it works,Demo workspace; no real product claim.,One CSV in. Every ad size out.,Try the demo,northstar-demo,swiss_grid,true

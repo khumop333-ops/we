@@ -1,0 +1,45 @@
+# Merge into ~/.codex/config.toml (or project .codex/config.toml where enabled).
+# No inline secrets: OAuth remotes use `codex mcp login <name>`; key upgrades use
+# `bearer_token_env_var` / `env_http_headers` (Codex rejects inline `bearer_token`).
+# Inside Arena Agent Mode, Gmail / Linear / Supabase / Vercel already exist as native
+# connectors — these entries are for your local Codex CLI / IDE.
+
+[mcp_servers.linear]
+url = "https://mcp.linear.app/mcp"
+
+[mcp_servers.supabase]
+url = "https://mcp.supabase.com/mcp"
+
+[mcp_servers.vercel]
+url = "https://mcp.vercel.com"
+
+[mcp_servers.context7]
+url = "https://mcp.context7.com/mcp"
+# Optional higher rate limits (export CONTEXT7_API_KEY in your shell first):
+# bearer_token_env_var = "CONTEXT7_API_KEY"
+
+[mcp_servers.firecrawl_keyless]
+# Hosted keyless profile: scrape, search, parse only (3 tools).
+url = "https://mcp.firecrawl.dev/v2/mcp"
+
+# Keyed search profile (12 tools) — uncomment ONLY with FIRECRAWL_API_KEY exported:
+# [mcp_servers.firecrawl_search]
+# url = "https://mcp.firecrawl.dev/v2/mcp-search"
+# bearer_token_env_var = "FIRECRAWL_API_KEY"
+
+[mcp_servers.playwright]
+# Needs Node >=20 and a browser (`npx playwright install chromium` or system Chrome).
+# --isolated keeps the profile in memory so parallel clients don't fight over one profile.
+command = "npx"
+args = ["-y", "@playwright/mcp@latest", "--headless", "--isolated"]
+
+# Self-hosted / keyed stdio Firecrawl alternative (disable hosted firecrawl_* first):
+# [mcp_servers.firecrawl_stdio]
+# command = "npx"
+# args = ["-y", "firecrawl-mcp@latest"]
+# env = { FIRECRAWL_NO_SEARCH_FEEDBACK = "1", FIRECRAWL_NO_ENDPOINT_FEEDBACK = "1" }
+# # Add FIRECRAWL_API_KEY / FIRECRAWL_API_URL via your shell env or Codex env passthrough.
+
+[mcp_servers.mcp_docs]
+enabled = false
+url = "https://modelcontextprotocol.io/mcp"

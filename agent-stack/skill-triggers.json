@@ -1,0 +1,985 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-10",
+  "source_of_truth": "stack-rules.json + reports/forks.json + FORKS_AUDIT.md",
+  "limits": {
+    "max_file_bytes": 262144,
+    "max_total_bytes": 1048576,
+    "max_files": 8
+  },
+  "allowed_text_suffixes": [
+    ".md",
+    ".txt",
+    ".py",
+    ".toml",
+    ".json",
+    ".yaml",
+    ".yml"
+  ],
+  "native_first": [
+    {
+      "id": "gmail",
+      "phrases": [
+        "gmail",
+        "triage email",
+        "inbox",
+        "draft email",
+        "send email"
+      ],
+      "use": "Arena native gmail connector (list/get first; send only on explicit approval)",
+      "avoid": "Third-party Gmail MCP relays"
+    },
+    {
+      "id": "linear",
+      "phrases": [
+        "linear",
+        "file ticket",
+        "triage issue",
+        "project tasks",
+        "sprint issue"
+      ],
+      "use": "Arena native linear connector (list/get IDs first)",
+      "avoid": "Extra Linear MCP proxy inside Arena"
+    },
+    {
+      "id": "supabase",
+      "phrases": [
+        "supabase",
+        "rls",
+        "row level security",
+        "postgres table",
+        "database migration"
+      ],
+      "use": "Arena native supabase connector + project-specific RLS tests",
+      "avoid": "Trusting gstack's migration-005-008 RLS script for app tables"
+    },
+    {
+      "id": "vercel",
+      "phrases": [
+        "vercel",
+        "deploy preview",
+        "production deployment"
+      ],
+      "use": "Arena native vercel connector + start_process 0.0.0.0 live preview with relative URLs",
+      "avoid": "Deploying stateful SQLite/SSE gateways (OmniRoute) to ephemeral serverless"
+    },
+    {
+      "id": "web-read",
+      "phrases": [
+        "look up",
+        "search the web",
+        "read this url",
+        "fetch page",
+        "check docs",
+        "latest docs"
+      ],
+      "use": "Arena web_search / fetch_page / image_search",
+      "avoid": "Installing Firecrawl or Context7 MCP inside Arena just to read public pages"
+    }
+  ],
+  "entries": [
+    {
+      "id": "engineering-playbook",
+      "fork": "khumop333-ops/gstack",
+      "source": "garrytan/gstack",
+      "ref": "beea6d41d9c3f5e0e3c0c3be8487d89be72acfaa",
+      "layer": "engineering-quality",
+      "license": "MIT",
+      "mode": "local",
+      "summary": "Whole-requirement coverage, reuse ladder, root-cause fixes, command guard & PR receipt.",
+      "phrases": [
+        "gstack",
+        "code review",
+        "pr review",
+        "pr receipt",
+        "ship checklist",
+        "pre-ship",
+        "root cause review",
+        "reuse ladder",
+        "verification receipt",
+        "destructive command"
+      ],
+      "signals": [],
+      "read": [
+        "local:AGENTS.md",
+        "agents-digest/gstack-AGENTS.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "Full gstack hooks need Bun >=1.4.2 + Claude Code/Codex (advisory elsewhere)"
+      ],
+      "guardrail": "gstack's verify-rls.sh covers only its own migrations 005-008; write RLS tests for YOUR tables. Run cmd_guard.py / pr_receipt.py locally."
+    },
+    {
+      "id": "karpathy-principles",
+      "fork": "khumop333-ops/andrej-karpathy-skills",
+      "source": "multica-ai/andrej-karpathy-skills",
+      "ref": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+      "layer": "engineering-behavior",
+      "license": "-",
+      "mode": "local",
+      "summary": "Think before coding, simplicity, surgical edits, goal-driven verification (paraphrased).",
+      "phrases": [
+        "karpathy",
+        "surgical edit",
+        "think before coding",
+        "minimal diff",
+        "avoid overengineering",
+        "over-engineering"
+      ],
+      "signals": [],
+      "read": [
+        "local:AGENTS.md"
+      ],
+      "subskills": {},
+      "needs": [],
+      "guardrail": "Upstream has NO LICENSE: apply paraphrased principles only; never bundle verbatim text in commercial templates."
+    },
+    {
+      "id": "caveman",
+      "fork": "khumop333-ops/caveman",
+      "source": "JuliusBrussee/caveman",
+      "ref": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "layer": "token-efficiency",
+      "license": "Apache-2.0",
+      "mode": "rules",
+      "summary": "Token discipline: Say-less concise output now; Read-less Go proxy / commercial Auto & Cloud outside Arena.",
+      "phrases": [
+        "caveman",
+        "token bloat",
+        "say less",
+        "read less",
+        "reduce tokens",
+        "token compression",
+        "shorter agent output",
+        "compress tool output"
+      ],
+      "signals": [],
+      "read": [
+        "skills/caveman/SKILL.md"
+      ],
+      "subskills": {
+        "surgical": [
+          "skills/surgical-patch/SKILL.md"
+        ],
+        "verify": [
+          "skills/verify-and-stop/SKILL.md"
+        ],
+        "investigate": [
+          "skills/investigate-first/SKILL.md"
+        ],
+        "refactor": [
+          "skills/safe-refactor/SKILL.md"
+        ]
+      },
+      "needs": [
+        "Read-less proxy needs Go/binary; Caveman Auto & Cloud are commercial"
+      ],
+      "guardrail": "Use ONLY ONE compression layer (Caveman XOR OmniRoute compressors). Respect Caveman trademark & commercial Auto/Cloud terms."
+    },
+    {
+      "id": "rubypowers",
+      "fork": "khumop333-ops/rubypowers",
+      "source": "lucianghinda/rubypowers",
+      "ref": "1824de0d63c9a153467f84aa7c27f285dc922217",
+      "layer": "ruby-rails-workflow",
+      "license": "MIT",
+      "mode": "rules",
+      "summary": "36 Rails-first skills: plan sign-off, Minitest+fixtures TDD, Hotwire, Brakeman, upgrades.",
+      "phrases": [
+        "rubypowers",
+        "rails",
+        "ruby on rails",
+        "minitest",
+        "brakeman",
+        "hotwire",
+        "turbo frame",
+        "stimulus",
+        "active record",
+        "rails upgrade",
+        "ruby upgrade",
+        "sandi metz"
+      ],
+      "signals": [
+        "Gemfile",
+        "config/routes.rb",
+        "bin/rails"
+      ],
+      "read": [
+        "skills/using-rubypowers/SKILL.md"
+      ],
+      "subskills": {
+        "plan": [
+          "skills/writing-plans/SKILL.md"
+        ],
+        "brainstorm": [
+          "skills/brainstorming/SKILL.md"
+        ],
+        "tdd": [
+          "skills/test-driven-development/SKILL.md"
+        ],
+        "test": [
+          "skills/test-driven-development/SKILL.md"
+        ],
+        "debug": [
+          "skills/systematic-debugging/SKILL.md"
+        ],
+        "brakeman": [
+          "skills/brakeman/SKILL.md"
+        ],
+        "security": [
+          "skills/brakeman/SKILL.md"
+        ],
+        "stimulus": [
+          "skills/hwc-stimulus-fundamentals/SKILL.md"
+        ],
+        "hotwire": [
+          "skills/hwc-realtime-streaming/SKILL.md"
+        ],
+        "upgrade": [
+          "skills/rails-upgrade/SKILL.md"
+        ],
+        "worktree": [
+          "skills/using-git-worktrees/SKILL.md"
+        ],
+        "review": [
+          "skills/requesting-code-review/SKILL.md"
+        ]
+      },
+      "needs": [
+        "Ruby + Bundler + app gems to execute Minitest/Brakeman (not installed in Arena)"
+      ],
+      "guardrail": "Get plan sign-off before large rewrites; Minitest+fixtures (no RSpec/Capybara); run tests/Brakeman on a Ruby runner."
+    },
+    {
+      "id": "marketingskills",
+      "fork": "khumop333-ops/marketingskills",
+      "source": "coreyhaines31/marketingskills",
+      "ref": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "layer": "growth-marketing",
+      "license": "MIT",
+      "mode": "rules",
+      "summary": "53 MIT growth skills: positioning, CRO, copy, SEO/AI-SEO/schema, ads, lifecycle, pricing, launches.",
+      "phrases": [
+        "marketingskills",
+        "product marketing",
+        "positioning",
+        "value proposition",
+        "messaging",
+        "landing page copy",
+        "cro",
+        "conversion rate",
+        "copywriting",
+        "seo",
+        "ai-seo",
+        "ai seo",
+        "schema markup",
+        "json-ld",
+        "programmatic seo",
+        "meta description",
+        "ad angle",
+        "ad copy",
+        "paid ads",
+        "cold email",
+        "outreach",
+        "prospecting",
+        "pricing",
+        "paywall",
+        "offer",
+        "onboarding",
+        "churn",
+        "referral",
+        "launch plan",
+        "launch checklist",
+        "press release",
+        "aso",
+        "ab test",
+        "a/b test",
+        "attribution",
+        "waitlist"
+      ],
+      "signals": [],
+      "read": [
+        "skills/product-marketing/SKILL.md"
+      ],
+      "subskills": {
+        "landing": [
+          "skills/cro/SKILL.md",
+          "skills/copywriting/SKILL.md"
+        ],
+        "cro": [
+          "skills/cro/SKILL.md",
+          "skills/ab-testing/SKILL.md"
+        ],
+        "conversion": [
+          "skills/cro/SKILL.md"
+        ],
+        "seo": [
+          "skills/seo-audit/SKILL.md",
+          "skills/site-architecture/SKILL.md"
+        ],
+        "ai-seo": [
+          "skills/ai-seo/SKILL.md"
+        ],
+        "ai seo": [
+          "skills/ai-seo/SKILL.md"
+        ],
+        "schema": [
+          "skills/schema/SKILL.md"
+        ],
+        "json-ld": [
+          "skills/schema/SKILL.md"
+        ],
+        "programmatic seo": [
+          "skills/programmatic-seo/SKILL.md"
+        ],
+        "meta description": [
+          "skills/seo-audit/SKILL.md",
+          "skills/copywriting/SKILL.md"
+        ],
+        "ad angle": [
+          "skills/ad-creative/SKILL.md"
+        ],
+        "ad copy": [
+          "skills/ad-creative/SKILL.md",
+          "skills/copywriting/SKILL.md"
+        ],
+        "paid ads": [
+          "skills/ads/SKILL.md",
+          "skills/ad-creative/SKILL.md"
+        ],
+        "cold email": [
+          "skills/cold-email/SKILL.md",
+          "skills/prospecting/SKILL.md"
+        ],
+        "outreach": [
+          "skills/cold-email/SKILL.md"
+        ],
+        "pricing": [
+          "skills/pricing/SKILL.md",
+          "skills/offers/SKILL.md"
+        ],
+        "paywall": [
+          "skills/paywalls/SKILL.md"
+        ],
+        "offer": [
+          "skills/offers/SKILL.md"
+        ],
+        "onboarding": [
+          "skills/onboarding/SKILL.md",
+          "skills/signup/SKILL.md"
+        ],
+        "churn": [
+          "skills/churn-prevention/SKILL.md"
+        ],
+        "referral": [
+          "skills/referrals/SKILL.md"
+        ],
+        "launch": [
+          "skills/launch/SKILL.md",
+          "skills/marketing-plan/SKILL.md"
+        ],
+        "waitlist": [
+          "skills/launch/SKILL.md",
+          "skills/signup/SKILL.md"
+        ],
+        "press": [
+          "skills/public-relations/SKILL.md"
+        ],
+        "aso": [
+          "skills/aso/SKILL.md"
+        ],
+        "attribution": [
+          "skills/attribution/SKILL.md",
+          "skills/conversion-tracking/SKILL.md"
+        ],
+        "ab test": [
+          "skills/ab-testing/SKILL.md"
+        ],
+        "a/b test": [
+          "skills/ab-testing/SKILL.md"
+        ],
+        "positioning": [
+          "skills/product-marketing/SKILL.md",
+          "skills/copywriting/SKILL.md"
+        ],
+        "competitor": [
+          "skills/competitor-profiling/SKILL.md"
+        ]
+      },
+      "needs": [
+        "Fork is -17 behind upstream v2.14.53 (FF blocked by integration 403); reading upstream SHA above is read-only",
+        "Optional ad/CRM/analytics tools need own credentials"
+      ],
+      "guardrail": "NEVER invent prices, discounts, customer counts, testimonials, or regulated-product claims; drafts/messages wait for user approval."
+    },
+    {
+      "id": "taste-skill",
+      "fork": "khumop333-ops/taste-skill",
+      "source": "Leonxlnx/taste-skill",
+      "ref": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "layer": "design-frontend",
+      "license": "MIT",
+      "mode": "rules",
+      "summary": "Anti-generic art direction: business-type palettes/type, 11 hero layouts, credited photos, copy-lint, 5-viewport Chrome gates.",
+      "phrases": [
+        "taste-skill",
+        "design direction",
+        "art direction",
+        "looks generic",
+        "generic ai",
+        "hero layout",
+        "landing page design",
+        "ui direction",
+        "typography",
+        "color palette",
+        "colour palette",
+        "redesign page",
+        "frontend polish",
+        "webgl"
+      ],
+      "signals": [],
+      "read": [
+        "skills/taste-skill/SKILL.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "Node 22+ for lint; Chrome/Chromium for 1440/1024/820/768/390px gates (not in Arena)"
+      ],
+      "guardrail": "Sets design direction; credit sourced photos; run Chrome viewport gates locally/CI; respect any explicit project plan lock."
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "fork": "khumop333-ops/nextlevelbuilder-ui-ux-pro-max-skill-Public",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "ref": "v2.15.0",
+      "layer": "design-system",
+      "license": "MIT",
+      "mode": "rules",
+      "summary": "Domain UI/UX, palette, font-pair & chart rules \u2014 use CANONICAL v2.15.0 (uipro-cli), not the stale zipped mirror.",
+      "phrases": [
+        "ui-ux-pro-max",
+        "uipro",
+        "design system rules",
+        "chart palette",
+        "dashboard design",
+        "ux rules",
+        "ui style",
+        "component palette",
+        "data table design"
+      ],
+      "signals": [],
+      "read": [
+        ".claude/skills/ui-ux-pro-max/SKILL.md"
+      ],
+      "subskills": {
+        "banner": [
+          ".claude/skills/banner-design/SKILL.md"
+        ],
+        "brand": [
+          ".claude/skills/brand/SKILL.md"
+        ],
+        "design system": [
+          ".claude/skills/design-system/SKILL.md"
+        ]
+      },
+      "needs": [],
+      "guardrail": "REPLACE fork of ganavisk March-2026 mirror (v2.0-era zip) with official nextlevelbuilder/ui-ux-pro-max-skill v2.15.0; domain lookup alongside taste-skill, not a 2nd art director."
+    },
+    {
+      "id": "dr-banner",
+      "fork": "khumop333-ops/Dr.-Banner",
+      "source": "local",
+      "ref": "v0.7.0-local",
+      "layer": "creative-automation",
+      "license": "MIT",
+      "mode": "local",
+      "summary": "Repaired v0.7.0 Pillow host: brief CSV/JSON -> 12 GDN/Meta/LinkedIn/X sizes, brand kits, A/B, WCAG/overflow/150KiB QA.",
+      "phrases": [
+        "dr-banner",
+        "dr.-banner",
+        "banner ad",
+        "banner ads",
+        "ad banner",
+        "display ad",
+        "display ads",
+        "gdn",
+        "google display",
+        "300x250",
+        "728x90",
+        "160x600",
+        "336x280",
+        "1080x1920",
+        "ad sizes",
+        "banner set",
+        "creative generator",
+        "social image set",
+        "og image set"
+      ],
+      "signals": [],
+      "read": [
+        "local:upgrades/dr-banner/README.md",
+        "local:upgrades/dr-banner/repo/README.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "Python 3.11+ + Pillow + Pydantic (runnable in Arena venv); brand TTF/OTF fonts for production"
+      ],
+      "guardrail": "NEVER run upstream 0.6.3 or visit/download from its index.html (8s/click redirect to https://gitscore.cc). Use ONLY repaired agent-stack/upgrades/dr-banner/repo; visual/legal/network-spec review still required."
+    },
+    {
+      "id": "video-use",
+      "fork": "khumop333-ops/video-use",
+      "source": "browser-use/video-use",
+      "ref": "43cfc566833548093455c9d4a46bd69913b7e552",
+      "layer": "video-editing",
+      "license": "MIT",
+      "mode": "host",
+      "summary": "Transcript-first editing: Scribe diarized ~12KB pack -> confirm EDL -> ffmpeg render -> <=3-loop cut self-eval.",
+      "phrases": [
+        "video-use",
+        "edit video",
+        "video editing",
+        "cutdown",
+        "cutdowns",
+        "talking head",
+        "talking-head",
+        "scribe transcript",
+        "edl",
+        "edit decision list",
+        "reels cut",
+        "shorts cut",
+        "ffmpeg",
+        "elevenlabs scribe",
+        "video chapters"
+      ],
+      "signals": [],
+      "read": [
+        "SKILL.md"
+      ],
+      "subskills": {
+        "manim": [
+          "skills/manim-video/SKILL.md"
+        ]
+      },
+      "needs": [
+        "ELEVENLABS_API_KEY (usage-billed)",
+        "ffmpeg",
+        "Python >=3.10 + outbound net on runner"
+      ],
+      "guardrail": "Draft EDL/hooks/render script in Arena; confirm EDL before render; run transcription + ffmpeg on key-equipped runner; respect source footage rights."
+    },
+    {
+      "id": "vision",
+      "fork": "khumop333-ops/vision",
+      "source": "heygen-com/hyperframes-launches",
+      "ref": "d7ac35069d74a3a437780579b3b7fe2f3eeace5f",
+      "layer": "motion-compositions",
+      "license": "Apache-2.0",
+      "mode": "host",
+      "summary": "20 HyperFrames launch-video HTML/CSS/JS compositions + storyboards to remix.",
+      "phrases": [
+        "hyperframes",
+        "heygen",
+        "launch video composition",
+        "motion storyboard",
+        "product launch animation",
+        "launch motion",
+        "animated launch"
+      ],
+      "signals": [],
+      "read": [
+        "README.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "Git LFS",
+        "HyperFrames CLI + browser/render toolchain"
+      ],
+      "guardrail": "Apache-2.0 covers code/docs ONLY: replace all bundled media, fonts, HeyGen & third-party logos before any commercial render."
+    },
+    {
+      "id": "context7",
+      "fork": "khumop333-ops/context7",
+      "source": "upstash/context7",
+      "ref": "1d1ee6edbfc4654057a3dfee0bcf35d07d0c45ee",
+      "layer": "library-docs",
+      "license": "MIT",
+      "mode": "host",
+      "summary": "Version-pinned library docs via ctx7 CLI / @upstash/context7-mcp for local & deployed agents.",
+      "phrases": [
+        "context7",
+        "ctx7",
+        "version-pinned docs",
+        "exact version docs",
+        "library docs mcp",
+        "resolve-library-id",
+        "upstash context7"
+      ],
+      "signals": [],
+      "read": [
+        "local:mcp/README.md",
+        "README.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "Node >=22.13; context7.com outside Arena bash allowlist; optional CONTEXT7_API_KEY for higher limits"
+      ],
+      "guardrail": "In Arena use web_search/fetch_page on official docs; configure ctx7 in external clients via agent-stack/mcp/. Fork master is -1 behind."
+    },
+    {
+      "id": "firecrawl",
+      "fork": "khumop333-ops/firecrawl",
+      "source": "firecrawl/firecrawl",
+      "ref": "1a0bc074146edf5e3482fa8145f62683775f9e17",
+      "layer": "web-knowledge",
+      "license": "AGPL-3.0",
+      "mode": "host",
+      "summary": "Full-site crawl/map/scrape/batch + PDF/Office parsing via Cloud fc- key, Rust Local :3002, or Docker self-host.",
+      "phrases": [
+        "firecrawl",
+        "site crawl",
+        "crawl site",
+        "full-site crawl",
+        "full site crawl",
+        "sitemap crawl",
+        "batch scrape",
+        "js-heavy scrape",
+        "scrape javascript",
+        "pdf batch",
+        "office doc parsing",
+        "map all urls"
+      ],
+      "signals": [],
+      "read": [
+        "README.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "FIRECRAWL_API_KEY (Cloud ~1,000 free credits/mo then paid) OR Docker+Redis+PG / Rust Local + Chrome"
+      ],
+      "guardrail": "AGPL-3.0 on apps/api & apps/local if modified & offered as network service (SDKs MIT; Alexandria/Agent/Interact/Monitor Cloud-only). Single pages in Arena -> web_search/fetch_page."
+    },
+    {
+      "id": "firecrawl-mcp",
+      "fork": "khumop333-ops/firecrawl-mcp-server",
+      "source": "firecrawl/firecrawl-mcp-server",
+      "ref": "8282ba548e720c2104ce7ad80ba2dc72ac1656ff",
+      "layer": "web-knowledge",
+      "license": "MIT",
+      "mode": "rules",
+      "summary": "Official Firecrawl MCP wrapper (up to 34 tools; keyless 3-tool / search 12-tool hosted endpoints) for external clients.",
+      "phrases": [
+        "firecrawl-mcp",
+        "firecrawl mcp",
+        "mcp.firecrawl.dev",
+        "firecrawl_no_search_feedback",
+        "firecrawl_mcp_allowed_hosts"
+      ],
+      "signals": [],
+      "read": [
+        "local:mcp/README.md",
+        "README.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "FIRECRAWL_API_KEY or FIRECRAWL_API_URL; unreachable from Arena bash"
+      ],
+      "guardrail": "Redundant inside Arena (use native web tools); use agent-stack/mcp/ secret-free configs for Claude Code/Codex/Cursor/OpenHands/StarNet."
+    },
+    {
+      "id": "playwright",
+      "fork": "khumop333-ops/playwright-mcp",
+      "source": "microsoft/playwright-mcp",
+      "ref": "954f81afe2c4cf9caa5da46a65a307831d7554fa",
+      "layer": "browser-automation",
+      "license": "Apache-2.0",
+      "mode": "host",
+      "summary": "Deterministic a11y-tree browser QA (playwright-mcp v0.0.86; playwright-cli + SKILLs for coding loops).",
+      "phrases": [
+        "playwright",
+        "playwright-mcp",
+        "playwright mcp",
+        "playwright-cli",
+        "browser qa",
+        "e2e test",
+        "end-to-end test",
+        "end to end test",
+        "accessibility tree",
+        "headless chromium",
+        "screenshot gate",
+        "flaky selector",
+        "locator"
+      ],
+      "signals": [
+        "playwright.config.ts",
+        "playwright.config.js"
+      ],
+      "read": [
+        "README.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "Node >=20 + Chromium/Chrome binary on runner (no browser in Arena)"
+      ],
+      "guardrail": "Write deterministic locator specs now & run where browser exists; prefer playwright-cli+SKILLs for coding loops; pair viewports with taste-skill."
+    },
+    {
+      "id": "browser-use",
+      "fork": "khumop333-ops/browser-use",
+      "source": "browser-use/browser-use",
+      "ref": "8e6a1c11b8f869f066a8331f6c53975480946aee",
+      "layer": "browser-automation",
+      "license": "MIT",
+      "mode": "host",
+      "summary": "Raw-CDP stealth LLM browser agent (v1.0.12) for dynamic multi-step flows locators cannot express; local Chrome or Cloud V4.",
+      "phrases": [
+        "browser-use",
+        "browser use",
+        "stealth browser",
+        "bot wall",
+        "cloud v4",
+        "dynamic browser flow",
+        "autonomous web agent",
+        "x402"
+      ],
+      "signals": [],
+      "read": [
+        "README.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "LLM API key (OpenAI-compatible base_url can point to OmniRoute) + Chrome + outbound web, or Cloud V4"
+      ],
+      "guardrail": "Use AFTER deterministic Playwright is insufficient; opt out of anonymous telemetry; scoped credentials + explicit approval for sensitive accounts."
+    },
+    {
+      "id": "omniroute",
+      "fork": "khumop333-ops/OmniRoute",
+      "source": "cheaper-inference/OmniRoute",
+      "ref": "v3.8.55",
+      "layer": "inference-gateway",
+      "license": "MIT",
+      "mode": "host",
+      "summary": "OpenAI-compatible /v1 LLM gateway: routing, quota failover, AES-256-GCM key vault, 15 compressors, MCP/A2A.",
+      "phrases": [
+        "omniroute",
+        "llm gateway",
+        "model failover",
+        "provider failover",
+        "multi-provider routing",
+        "openai-compatible gateway",
+        "byok router",
+        "llm proxy",
+        "key vault"
+      ],
+      "signals": [],
+      "read": [
+        "README.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "PIN v3.8.55 (release/v3.8.56 branch is -10 & unreleased-tip)",
+        "Node >=22.22.2 <23 || >=24 <27",
+        "Stateful SQLite/SSE on Docker/VPS/Fly/K8s (NOT Vercel serverless)",
+        "BYOK provider keys"
+      ],
+      "guardrail": "Free-token headline is shared/ended pools (~116M/mo dedup BYOK estimate); back up SQLite, strong dashboard auth, never stack Caveman + OmniRoute compression."
+    },
+    {
+      "id": "openhands",
+      "fork": "khumop333-ops/OpenHands",
+      "source": "OpenHands/OpenHands",
+      "ref": "e4fa18414cf494c5660c412dfd3aa8f76d80ab11",
+      "layer": "agent-harness",
+      "license": "MIT",
+      "mode": "host",
+      "summary": "Self-hosted Agent Canvas v1.51.0: multi-agent ACP hub + scheduled/webhook GitHub/Linear/Slack/Notion automations.",
+      "phrases": [
+        "openhands",
+        "agent canvas",
+        "acp hub",
+        "scheduled agent",
+        "webhook automation",
+        "nightly triage",
+        "nightly issue",
+        "always-on agent",
+        "always on agent",
+        "multi-agent control"
+      ],
+      "signals": [],
+      "read": [
+        "local:mcp/openhands.mcp.json",
+        "local:mcp/README.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "Node 24+ + pinned npm 11.12.1 + uv/uvx OR Docker; BYO LLM keys",
+        "Fork main -3 behind (clean FF available)"
+      ],
+      "guardrail": "Isolate with Docker/VM (local backend gets host FS); mind #19131 credential-rename & cross-transport duplicate-name quirks; Arena already covers interactive work."
+    },
+    {
+      "id": "starnet",
+      "fork": "khumop333-ops/starnet",
+      "source": "androoAGI/starnet",
+      "ref": "9e6b45c9d78dc24815656131853732ffc798b7ee",
+      "layer": "agent-harness",
+      "license": "MIT",
+      "mode": "host",
+      "summary": "Local-first pixel-art agent station: capability rooms, OUTBOX, Night Shift, keychain/op:// secrets, Docker Safe Cell stdio MCP.",
+      "phrases": [
+        "starnet",
+        "safe cell",
+        "pixel-art station",
+        "pixel art agent",
+        "night shift",
+        "outbox deliverable",
+        "op://"
+      ],
+      "signals": [],
+      "read": [
+        "local:mcp/starnet.connectors.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "Node sidecar; Tauri/Rust for Win/macOS desktop; Docker for Safe Cells; BYOK (OpenRouter/OAuth/Ollama)"
+      ],
+      "guardrail": "MIT code ONLY: rebrand StarNet name/logo/sprites if distributed. Fork is -8,730 behind v0.16.0 (approved FF blocked by integration 403)."
+    },
+    {
+      "id": "e2b",
+      "fork": "khumop333-ops/E2B",
+      "source": "e2b-dev/E2B",
+      "ref": "2a6afdcb96a522c57da8598f0e564f348af7cf79",
+      "layer": "sandbox-infrastructure",
+      "license": "Apache-2.0",
+      "also_covers": [
+        "khumop333-ops/desktop"
+      ],
+      "mode": "host",
+      "summary": "Apache-2.0 Sandbox / Code Interpreter / Desktop SDKs for running untrusted user or agent code in apps you ship.",
+      "phrases": [
+        "e2b",
+        "untrusted code",
+        "run user code",
+        "execute user code",
+        "code interpreter sandbox",
+        "per-job sandbox",
+        "sandboxed python",
+        "microvm",
+        "firecracker sandbox",
+        "e2b desktop",
+        "e2b-desktop",
+        "vnc sandbox",
+        "computer use sandbox"
+      ],
+      "signals": [],
+      "read": [
+        "README.md"
+      ],
+      "subskills": {},
+      "needs": [
+        "E2B_API_KEY kept server-side (metered cloud) OR self-hosted Firecracker/K8s infra"
+      ],
+      "guardrail": "CONSOLIDATE desktop fork -> e2b-dev/E2B (packages/desktop-js & packages/desktop-python); desktop repo keeps only template/examples."
+    },
+    {
+      "id": "mcp-servers-reference",
+      "fork": "khumop333-ops/servers",
+      "source": "modelcontextprotocol/servers",
+      "ref": "e849e7cd19678b358ec1cd0465a74e122b6443c1",
+      "layer": "mcp-reference",
+      "license": "Mixed (see repo LICENSE)",
+      "mode": "reference",
+      "summary": "7 official educational MCP servers (everything, fetch, filesystem, git, memory, sequentialthinking, time).",
+      "phrases": [
+        "modelcontextprotocol/servers",
+        "mcp reference",
+        "build an mcp server",
+        "write an mcp server",
+        "stdio mcp example",
+        "sequentialthinking",
+        "streamable http mcp"
+      ],
+      "signals": [],
+      "read": [
+        "README.md"
+      ],
+      "subskills": {},
+      "needs": [],
+      "guardrail": "Educational ONLY \u2014 do not expose unhardened; GitHub/Postgres/Puppeteer/Brave/Slack/Drive moved to servers-archived or first-party vendors; use registry.modelcontextprotocol.io."
+    },
+    {
+      "id": "awesome-mcp-servers",
+      "fork": "khumop333-ops/awesome-mcp-servers",
+      "source": "punkpeye/awesome-mcp-servers",
+      "ref": "f4bde9c689032d677b600f3c1dcf5d32f2c12ac6",
+      "layer": "discovery-catalog",
+      "license": "MIT",
+      "mode": "reference",
+      "summary": "~1,400-entry catalog of installable/self-hosted MCP servers (Glama-synced, ~0.65-0.68 GB).",
+      "phrases": [
+        "awesome-mcp-servers",
+        "find an mcp",
+        "find mcp server",
+        "self-hosted mcp list",
+        "mcp directory"
+      ],
+      "signals": [],
+      "read": [],
+      "subskills": {},
+      "needs": [
+        "Shallow/sparse clone only if ever needed (~0.68 GB)"
+      ],
+      "guardrail": "Discovery index ONLY: vet every third-party entry code, install scripts, OAuth scopes & FS/network permissions before installing."
+    },
+    {
+      "id": "awesome-remote-mcp",
+      "fork": "khumop333-ops/awesome-remote-mcp-servers",
+      "source": "punkpeye/awesome-remote-mcp-servers",
+      "ref": "f9d3c6cdff10bf45bbce3ccbd97a6a40f5fe3e59",
+      "layer": "discovery-catalog",
+      "license": "MIT",
+      "mode": "reference",
+      "summary": "Curated hosted remote MCP endpoints incl. official Linear, Supabase & Vercel URLs.",
+      "phrases": [
+        "awesome-remote-mcp",
+        "remote mcp url",
+        "hosted mcp endpoint",
+        "official mcp url",
+        "mcp.linear.app",
+        "mcp.supabase.com",
+        "mcp.vercel.com"
+      ],
+      "signals": [],
+      "read": [
+        "local:mcp/README.md"
+      ],
+      "subskills": {},
+      "needs": [],
+      "guardrail": "Gmail/Linear/Supabase/Vercel are ALREADY native Arena connectors; use catalog for OTHER clients & prefer first-party endpoints over relays."
+    },
+    {
+      "id": "awesome-prompts",
+      "fork": "khumop333-ops/awesome-prompts",
+      "source": "browser-use/awesome-prompts",
+      "ref": "20c154faefccafa79b35a4a1b9622a85ca8207fc",
+      "layer": "browser-prompts",
+      "license": "-",
+      "mode": "reference",
+      "summary": "~40+ stale (2025-03) browser-agent prompt templates: preconditions, stop conditions, checklists, structured outputs.",
+      "phrases": [
+        "awesome-prompts",
+        "browser prompt template",
+        "agent stop condition",
+        "structured output prompt"
+      ],
+      "signals": [],
+      "read": [],
+      "subskills": {},
+      "needs": [],
+      "guardrail": "NO LICENSE + stale 2025-03: adapt task-framing patterns only; no verbatim commercial copy."
+    }
+  ]
+}
