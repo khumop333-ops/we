@@ -1,0 +1,25 @@
+{
+  "name": "editorial-reel",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts EditorialReel out/reel.mp4",
+    "still": "remotion still src/index.ts EditorialReel out/frame.png"
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/inter": "^5.3.1",
+    "@remotion/cli": "^4.0.549",
+    "@sparticuz/chromium": "^158.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
