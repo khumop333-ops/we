@@ -1,0 +1,25 @@
+{
+  "name": "roma-brand",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ROMA 9:16 kinetic brand film — roma.africa",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts RomaBrand out/roma-brand.mp4",
+    "still": "remotion still src/index.ts RomaBrand out/frame.png"
+  },
+  "dependencies": {
+    "@fontsource/montserrat": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1",
+    "@remotion/cli": "^4.0.549",
+    "@sparticuz/chromium": "^158.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
