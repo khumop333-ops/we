@@ -1,0 +1,23 @@
+{
+  "name": "roma-quiet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ROMA 1:1 quiet brand spot — roma.africa",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts RomaSquare out/roma-quiet.mp4",
+    "still": "remotion still src/index.ts RomaSquare out/frame.png"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "@sparticuz/chromium": "^158.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
